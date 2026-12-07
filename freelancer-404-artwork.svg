@@ -1,0 +1,429 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 680 492" class="artwork" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="workbench" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#132D59"/>
+      <stop offset=".56" stop-color="#0B2350"/>
+      <stop offset="1" stop-color="#131832"/>
+    </linearGradient>
+    <radialGradient id="worklight" cx=".62" cy=".37" r=".58">
+      <stop stop-color="#287FEB" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#205DBA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="workbench-rim" cx=".99" cy=".89" r=".46">
+      <stop stop-color="#B949A3" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#E60278" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blueprint-paper" x1="0" x2=".92" y1="0" y2="1">
+      <stop stop-color="#2361AA"/>
+      <stop offset=".52" stop-color="#194C90"/>
+      <stop offset="1" stop-color="#142F61"/>
+    </linearGradient>
+    <linearGradient id="paper-roll">
+      <stop stop-color="#122F5C"/>
+      <stop offset=".38" stop-color="#2B63AD"/>
+      <stop offset=".65" stop-color="#4689DE"/>
+      <stop offset="1" stop-color="#18437E"/>
+    </linearGradient>
+    <linearGradient id="number-face" x2=".7" y2="1">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset=".42" stop-color="#DAEDFF"/>
+      <stop offset="1" stop-color="#86BAFF"/>
+    </linearGradient>
+    <linearGradient id="number-fold" x2="1" y2="1">
+      <stop stop-color="#DBEEFF"/>
+      <stop offset=".48" stop-color="#94C5FF"/>
+      <stop offset="1" stop-color="#5D98F2"/>
+    </linearGradient>
+    <linearGradient id="number-edge" x2=".2" y2="1">
+      <stop stop-color="#D4EDFF"/>
+      <stop offset=".43" stop-color="#91C7FF"/>
+      <stop offset="1" stop-color="#487EDB"/>
+    </linearGradient>
+    <linearGradient id="number-extrusion" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#5988C9"/>
+      <stop offset=".45" stop-color="#2B559D"/>
+      <stop offset="1" stop-color="#142F6B"/>
+    </linearGradient>
+    <linearGradient id="bird-body" x2=".8" y2="1">
+      <stop stop-color="#B9DBFF"/>
+      <stop offset=".33" stop-color="#589BF5"/>
+      <stop offset=".68" stop-color="#1772EB"/>
+      <stop offset="1" stop-color="#184FA8"/>
+    </linearGradient>
+    <linearGradient id="bird-pink" x2=".45" y2="1">
+      <stop stop-color="#FFB1CB"/>
+      <stop offset=".46" stop-color="#F74B9F"/>
+      <stop offset=".72" stop-color="#E60278"/>
+      <stop offset="1" stop-color="#A91063"/>
+    </linearGradient>
+    <radialGradient id="workbench-vignette" cx=".49" cy=".43" r=".69">
+      <stop offset=".47" stop-color="#071735" stop-opacity="0"/>
+      <stop offset="1" stop-color="#040D21" stop-opacity=".74"/>
+    </radialGradient>
+    <radialGradient id="slot-light">
+      <stop stop-color="#7DBBFF" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#7DBBFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hover-shadow">
+      <stop stop-color="#04132F" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#04132F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="curl-edge" x2="1" y2="1">
+      <stop stop-color="#83B8FF"/>
+      <stop offset=".53" stop-color="#356BAE"/>
+      <stop offset="1" stop-color="#112F61"/>
+    </linearGradient>
+    <linearGradient id="glass-lens" x2=".8" y2="1">
+      <stop stop-color="#D5F5FF" stop-opacity=".75"/>
+      <stop offset=".42" stop-color="#6BBEFF" stop-opacity=".28"/>
+      <stop offset=".66" stop-color="#286ADC" stop-opacity=".26"/>
+      <stop offset="1" stop-color="#B4EDFF" stop-opacity=".54"/>
+    </linearGradient>
+    <linearGradient id="glass-rim" x2="1" y2="1">
+      <stop stop-color="#F5FAFF"/>
+      <stop offset=".5" stop-color="#91BCFA"/>
+      <stop offset="1" stop-color="#528CEF"/>
+    </linearGradient>
+    <linearGradient id="bird-wing" x2="1" y2="1">
+      <stop stop-color="#81D1FF"/>
+      <stop offset=".52" stop-color="#398AF3"/>
+      <stop offset="1" stop-color="#1772EB"/>
+    </linearGradient>
+    <linearGradient id="bird-wing-light" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#D8F5FF"/>
+      <stop offset=".4" stop-color="#86D9FF"/>
+      <stop offset="1" stop-color="#2676D8"/>
+    </linearGradient>
+    <linearGradient id="bird-wing-shade" x1="1" y1="0" x2="0" y2="1">
+      <stop stop-color="#57A6FF"/>
+      <stop offset=".42" stop-color="#1772EB"/>
+      <stop offset="1" stop-color="#0A347E"/>
+    </linearGradient>
+    <linearGradient id="bird-fold-shade" x2=".8" y2="1">
+      <stop stop-color="#3C98F4"/>
+      <stop offset=".51" stop-color="#1854B6"/>
+      <stop offset="1" stop-color="#102862"/>
+    </linearGradient>
+    <radialGradient id="bird-eye-lens" cx=".32" cy=".28" r=".79">
+      <stop stop-color="#315A97"/>
+      <stop offset=".5" stop-color="#0A234F"/>
+      <stop offset="1" stop-color="#040E2B"/>
+    </radialGradient>
+    <linearGradient id="hat-gold" x1=".1" y1="0" x2=".84" y2="1">
+      <stop stop-color="#FFF7BA"/>
+      <stop offset=".32" stop-color="#FFD747"/>
+      <stop offset=".67" stop-color="#E1B000"/>
+      <stop offset="1" stop-color="#AF7300"/>
+    </linearGradient>
+    <linearGradient id="hat-brim" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFF2A2"/>
+      <stop offset=".52" stop-color="#FFD747"/>
+      <stop offset="1" stop-color="#BE8500"/>
+    </linearGradient>
+    <linearGradient id="scanner-light" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#DAFAFF" stop-opacity=".76"/>
+      <stop offset=".37" stop-color="#82DBFF" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#64CEFF" stop-opacity=".06"/>
+    </linearGradient>
+    <radialGradient id="scanner-footprint">
+      <stop stop-color="#C2F5FF" stop-opacity=".53"/>
+      <stop offset="1" stop-color="#46BAFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="seal-metal" x1="0" y1="0" x2=".9" y2="1">
+      <stop stop-color="#FFF8CF"/>
+      <stop offset=".24" stop-color="#FFD747"/>
+      <stop offset=".45" stop-color="#BD8403"/>
+      <stop offset=".66" stop-color="#FFF0A5"/>
+      <stop offset=".84" stop-color="#E1B000"/>
+      <stop offset="1" stop-color="#A66B07"/>
+    </linearGradient>
+    <linearGradient id="seal-center" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#63401C"/>
+      <stop offset=".55" stop-color="#342816"/>
+      <stop offset="1" stop-color="#1F1F23"/>
+    </linearGradient>
+    <pattern id="workbench-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#A2C7FF" stroke-opacity=".13"/>
+    </pattern>
+    <pattern id="blueprint-grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M12 0H0V12" fill="none" stroke="#AECFFF" stroke-opacity=".16"/>
+    </pattern>
+    <pattern id="blueprint-grid-major" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#AED0FF" stroke-opacity=".18"/>
+    </pattern>
+    <pattern id="paper-grain" width="11" height="13" patternUnits="userSpaceOnUse">
+      <path d="M1 3h1m6 1h.5m-3 6h1m4 2h.5" stroke="#D9EAFE" stroke-width=".55" opacity=".34"/>
+      <path d="M4 1h1m4 6h1m-9 5h1" stroke="#081D46" stroke-width=".7" opacity=".45"/>
+    </pattern>
+    <clipPath id="paper-grid-clip"><rect x="63" y="180" width="554" height="288" rx="8"/></clipPath>
+    <clipPath id="lens-clip"><circle cx="338" cy="220" r="33"/></clipPath>
+    <filter id="paper-shadow" x="0" y="0" width="680" height="540" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="13" stdDeviation="14" flood-color="#040D27" flood-opacity=".66"/>
+    </filter>
+    <filter id="bird-shadow" x="230" y="8" width="360" height="385" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#071C4D" flood-opacity=".56"/>
+    </filter>
+    <filter id="four-cast-shadow" x="62" y="247" width="196" height="202" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <path id="four-profile" fill-rule="evenodd" d="M153 270h40v80h27v27h-27v35h-32v-35H93v-27Zm8 39-31 41h31Z"/>
+    <path id="four-depth" d="M193 270l12 13v67h-12Zm27 80 12 13v27h-27l-12-13h27Zm-27 27 12 13v35h-32l-12-13h32ZM93 377h68v13h-56Zm68-68v18l-17 23h-14Z"/>
+    <path id="four-diagonal" d="m153 270h40l-32 39-31 41H93Z"/>
+    <path id="four-upright" d="M193 270v80l-32 14v-55Z"/>
+    <path id="four-crossbar" d="M93 350h68l32 14 0 13H93Z"/>
+    <path id="four-tip" d="M193 350h27v27h-27l-15-13Z"/>
+    <path id="four-foot" d="M161 377h32v35h-32Z"/>
+    <path id="slot-shape" pathLength="520" d="M318 257h44a48 48 0 0 1 48 48v55a48 48 0 0 1-48 48h-44a48 48 0 0 1-48-48v-55a48 48 0 0 1 48-48Z"/>
+    <path id="sparkle" d="M0-9C1.4-2.4 2.4-1.4 9 0 2.4 1.4 1.4 2.4 0 9-1.4 2.4-2.4 1.4-9 0-2.4-1.4-1.4-2.4 0-9Z"/>
+    <path id="seal-profile" d="m340 278 22 10 21 21 10 24-10 23-21 21-22 10-23-10-21-21-10-23 10-24 21-21Z"/>
+  </defs>
+
+  <g id="layer-blueprint" inkscape:groupmode="layer" inkscape:label="Studio and Blueprint">
+    <rect width="680" height="492" fill="url(#workbench)"/>
+    <rect width="680" height="492" fill="url(#worklight)"/>
+    <rect width="680" height="492" fill="url(#workbench-rim)"/>
+    <rect class="bench-grid" width="680" height="492" fill="url(#workbench-grid)"/>
+    <rect width="680" height="492" fill="url(#workbench-vignette)"/>
+    <g fill="none" stroke="#8CB9FF" opacity=".24">
+      <path d="M41 136v-28h28m568 28v-28h-28"/>
+      <path d="M228 157a153 153 0 0 1 282-37m20 23 8 12m-323-16 8 4" stroke-dasharray="4 7"/>
+      <path d="M559 115h28m-14-14v28M107 141h14m-7-7v14M592 146h12m-6-6v12"/>
+    </g>
+    <g class="plan-depth">
+      <g class="blueprint-shake">
+        <g class="paper-unroll" filter="url(#paper-shadow)">
+          <rect x="47" y="179" width="586" height="290" rx="18" fill="url(#blueprint-paper)" stroke="#6298E7" stroke-width="1.5"/>
+          <g clip-path="url(#paper-grid-clip)">
+            <g class="paper-grid">
+              <rect x="51" y="168" width="578" height="312" fill="url(#blueprint-grid)"/>
+              <rect x="51" y="168" width="578" height="312" fill="url(#blueprint-grid-major)"/>
+            </g>
+            <rect x="63" y="180" width="554" height="288" fill="url(#paper-grain)"/>
+          </g>
+          <path d="M77 196h526v256H77z" fill="none" stroke="#B2D3FF" stroke-opacity=".4"/>
+          <path d="M77 215v-19h19m488 0h19v19m0 218v19h-19m-488 0H77v-19" fill="none" stroke="#BBDBFF" stroke-width="1.5" stroke-opacity=".7"/>
+          <path d="M82 228h7m-7 16h4m-4 16h7m-7 16h4m-4 16h7m-7 16h4m-4 16h7m-7 16h4m-4 16h7m-7 16h4m-4 16h7m-7 16h4m-4 16h7M95 446v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6m16 6v-3m16 3v-6" fill="none" stroke="#BDDBFF" stroke-opacity=".42"/>
+          <g class="paper-curl">
+            <path d="M565 468q29-9 46-37l-3 24q-4 12-16 13Z" fill="url(#curl-edge)"/>
+            <path d="M566 468q27-8 45-37" fill="none" stroke="#B1D5FF" opacity=".64"/>
+          </g>
+        </g>
+        <g class="paper-roll roll-left">
+          <rect x="42" y="171" width="25" height="304" rx="12.5" fill="url(#paper-roll)" stroke="#679BE5" stroke-width="1.1"/>
+          <path d="M50 189v268m-7 1c4 6 18 6 23 0" fill="none" stroke="#A4D3FF" stroke-opacity=".63"/>
+          <ellipse cx="54.5" cy="178.5" rx="8" ry="4" fill="none" stroke="#A4D3FF" stroke-opacity=".63"/>
+        </g>
+        <g class="paper-roll roll-right">
+          <rect x="613" y="171" width="25" height="304" rx="12.5" fill="url(#paper-roll)" stroke="#679BE5" stroke-width="1.1"/>
+          <path d="M621 189v268m-7 1c4 6 18 6 23 0" fill="none" stroke="#A4D3FF" stroke-opacity=".63"/>
+          <ellipse cx="625.5" cy="178.5" rx="8" ry="4" fill="none" stroke="#A4D3FF" stroke-opacity=".63"/>
+        </g>
+        <g class="measurements" fill="none" stroke="#A6D5FF" stroke-opacity=".64">
+          <path d="M250 277v-27h26m128 0h26v27m0 111v27h-26m-128 0h-26v-27" stroke-width="1.3"/>
+          <path d="M250 256v-26m180 26v-26m-177 6h174m-174 0 7-4m-7 4 7 4m167-4-7-4m7 4-7 4"/>
+          <path d="M258 327h-21m0 0 5-4m-5 4 5 4m180-4h21m0 0-5-4m5 4-5 4M340 407v17m0 0-4-5m4 5 4-5"/>
+          <path d="M105 247h105m-105 0 6-4m-6 4 6 4m99-4-6-4m6 4-6 4m-99-11v14m105-14v14m260-7h105m-105 0 6-4m-6 4 6 4m99-4-6-4m6 4-6 4m-99-11v14m105-14v14" opacity=".58"/>
+        </g>
+        <g class="slot-art">
+          <use href="#slot-shape" fill="#0D2E62" fill-opacity=".66"/>
+          <ellipse class="slot-glow" cx="340" cy="332" rx="73" ry="78" fill="url(#slot-light)" opacity=".55"/>
+          <g fill="none" stroke-width="2.3">
+            <use class="slot-dashes" href="#slot-shape" stroke="#BBDFFF" stroke-dasharray="6 7"/>
+            <use class="slot-trace" href="#slot-shape" stroke="#BBDFFF" stroke-dasharray="520" opacity="0"/>
+            <g class="slot-march" opacity="0" stroke="#BBDFFF" stroke-dasharray="6 7">
+              <use href="#slot-shape" stroke-dashoffset="0" style="--step:0"/>
+              <use href="#slot-shape" stroke-dashoffset="-3.25" style="--step:-1"/>
+              <use href="#slot-shape" stroke-dashoffset="-6.5" style="--step:-2"/>
+              <use href="#slot-shape" stroke-dashoffset="-9.75" style="--step:-3"/>
+            </g>
+          </g>
+          <path d="M340 272v120m-55-59h110" fill="none" stroke="#8CBAF3" stroke-dasharray="2 6" opacity=".44"/>
+          <circle cx="340" cy="333" r="15" fill="none" stroke="#A9D4FF" opacity=".32"/>
+          <path d="M335 333h10m-5-5v10" fill="none" stroke="#ABD8FF" opacity=".68"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g id="layer-404-geometry" inkscape:groupmode="layer" inkscape:label="404 Geometry" class="plan-depth">
+    <g class="blueprint-shake">
+      <g id="left-four" style="--four-delay:300ms">
+        <g class="four-shadow">
+          <use href="#four-profile" transform="translate(14 20)" fill="#071938" opacity=".76" filter="url(#four-cast-shadow)"/>
+          <use href="#four-profile" transform="translate(11 14)" fill="#0B234E" opacity=".76"/>
+          <use href="#four-depth" fill="url(#number-extrusion)"/>
+        </g>
+        <use class="four-facet" href="#four-diagonal" fill="url(#number-face)" style="--facet-index:0;--fold-turn:-1"/>
+        <use class="four-facet" href="#four-upright" fill="url(#number-fold)" style="--facet-index:1;--fold-turn:1"/>
+        <use class="four-facet" href="#four-crossbar" fill="url(#number-edge)" style="--facet-index:2;--fold-turn:-1"/>
+        <use class="four-facet" href="#four-tip" fill="url(#number-face)" style="--facet-index:3;--fold-turn:1"/>
+        <use class="four-facet" href="#four-foot" fill="url(#number-fold)" style="--facet-index:4;--fold-turn:-1"/>
+        <use class="four-seams" href="#four-profile" fill="none" stroke="#D7ECFF" stroke-width="1.2" stroke-linejoin="round"/>
+      </g>
+      <g id="right-four" transform="translate(366)" style="--four-delay:385ms">
+        <g class="four-shadow">
+          <use href="#four-profile" transform="translate(14 20)" fill="#071938" opacity=".76" filter="url(#four-cast-shadow)"/>
+          <use href="#four-profile" transform="translate(11 14)" fill="#0B234E" opacity=".76"/>
+          <use href="#four-depth" fill="url(#number-extrusion)"/>
+        </g>
+        <use class="four-facet" href="#four-diagonal" fill="url(#number-face)" style="--facet-index:0;--fold-turn:-1"/>
+        <use class="four-facet" href="#four-upright" fill="url(#number-fold)" style="--facet-index:1;--fold-turn:1"/>
+        <use class="four-facet" href="#four-crossbar" fill="url(#number-edge)" style="--facet-index:2;--fold-turn:-1"/>
+        <use class="four-facet" href="#four-tip" fill="url(#number-face)" style="--facet-index:3;--fold-turn:1"/>
+        <use class="four-facet" href="#four-foot" fill="url(#number-fold)" style="--facet-index:4;--fold-turn:-1"/>
+        <use class="four-seams" href="#four-profile" fill="none" stroke="#D7ECFF" stroke-width="1.2" stroke-linejoin="round"/>
+      </g>
+      <g class="stamp-ripple" fill="none" stroke="#FFD747" opacity="0">
+        <circle cx="340" cy="333" r="49" opacity=".36" stroke-width="6"/>
+        <circle cx="340" cy="333" r="55" stroke-width="1.5"/>
+        <circle cx="340" cy="333" r="61" opacity=".86" stroke-dasharray="3 9"/>
+      </g>
+      <g id="layer-gold-seal" inkscape:groupmode="layer" inkscape:label="Verified Gold Seal" class="gold-seal" opacity="0">
+        <circle cx="340" cy="333" r="60" fill="#FFDA5B" fill-opacity=".11" stroke="#FFE995" stroke-width="1" stroke-dasharray="3 5"/>
+        <use href="#seal-profile" transform="translate(2 6)" fill="#805113" stroke="#12203A" stroke-width="3"/>
+        <use href="#seal-profile" fill="url(#seal-metal)" stroke="#FFEDAC" stroke-width="1.3" stroke-linejoin="round"/>
+        <path d="m340 278 10 19-10-5-17 7-6-11Zm43 31 10 24-15 0-5-15Zm0 47-21 21-22 10 0-11 17-6 14-14Zm-87 0-10-23 10-24 7 9-5 15 6 16Z" fill="#FFF0A5" opacity=".67"/>
+        <path d="m340 292 16 7 17 17 7 17-7 17-17 17-16 7-17-7-17-17-7-17 7-17 17-17Z" fill="none" stroke="#805200" stroke-width="1.4"/>
+        <circle cx="340" cy="333" r="35" fill="url(#seal-center)" stroke="#FFF0AA" stroke-width="1.25"/>
+        <circle cx="340" cy="333" r="29" fill="none" stroke="#FFD747" stroke-opacity=".52" stroke-dasharray="1 4"/>
+        <path d="m319 333 12 12 30-29-4 13-26 25-16-16Z" fill="#E1B000"/>
+        <path d="m319 333 12 12 30-29-10 4-20 19-8-9Z" fill="#FFF3BC"/>
+        <use href="#sparkle" transform="translate(367 312) scale(.46)" fill="#FFF4CC"/>
+        <path d="M340 282v6m0 91v5m-49-51h6m86 0h6" stroke="#FFF0AA" stroke-linecap="round"/>
+      </g>
+      <g class="stamp-sparkles" opacity="0" fill="#FFD747">
+        <use href="#sparkle" transform="translate(275 294) scale(.64)"/>
+        <use href="#sparkle" transform="translate(402 284) scale(.84)"/>
+        <use href="#sparkle" transform="translate(405 378) scale(.52)"/>
+        <use href="#sparkle" transform="translate(278 380) scale(.42)"/>
+      </g>
+    </g>
+  </g>
+
+  <g id="layer-inspection-cues" inkscape:groupmode="layer" inkscape:label="Inspection Cues" class="inspection-cues" fill="#FFD747">
+    <g class="question-mark" opacity="0">
+      <path d="M266 205c0-9 7-15 16-15 10 0 16 6 16 14 0 7-6 11-11 14-3 2-4 4-4 7" fill="none" stroke="#FFD747" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="283" cy="234" r="3.2"/>
+    </g>
+    <path class="sweat-drop" d="M372 126c2 8 4 11 0 15-4 4-12 0-9-6 2-4 6-5 9-9Z" fill="#A8E3FF" opacity="0"/>
+  </g>
+  <ellipse class="bird-ground-shadow" cx="432" cy="304" rx="98" ry="21" fill="url(#hover-shadow)" opacity=".6"/>
+
+  <g class="bird-depth">
+    <g class="bird-entry">
+      <g class="bird-body-motion">
+        <g id="layer-hummingbird" inkscape:groupmode="layer" inkscape:label="Origami Hummingbird" filter="url(#bird-shadow)">
+          <g class="bird-wing-back">
+            <path d="m457 147 53-90 57-13-49 54-26 53-29 17Z" fill="url(#bird-fold-shade)"/>
+            <path d="m463 151 47-94 57-13-69 67Z" fill="url(#bird-wing)"/>
+            <path d="m498 111 69-67-49 54-26 53Z" fill="url(#bird-wing-shade)"/>
+            <path d="m510 57 57-13-40 17-27 44Z" fill="#B3E4FF" opacity=".68"/>
+            <path d="m528 60 36-14m-66 64 19-14-25 54" fill="none" stroke="#93D0FF" stroke-width=".9" opacity=".7"/>
+          </g>
+          <g class="bird-tail">
+            <path d="m464 154 88 39-42 4-33-15Z" fill="url(#bird-wing-shade)"/>
+            <path d="m478 172 68 55-48-17-29-24Z" fill="url(#bird-fold-shade)"/>
+            <path d="m480 178 29 22 37 27-29-30Z" fill="url(#bird-wing-light)"/>
+            <path d="m481 171 71 22-35 4Z" fill="url(#bird-wing)"/>
+            <path d="m482 179 17 31-30-24Z" fill="#103885"/>
+          </g>
+          <path d="m400 124 31-13 31 19 33 39-20 30-42-7-28-21-22-20Z" fill="url(#bird-body)"/>
+          <path d="m408 143 33-10 54 36-20 30-42-7-28-21Z" fill="url(#bird-body)"/>
+          <path d="m435 164 31-12 29 17-20 30Z" fill="url(#bird-fold-shade)"/>
+          <path d="m435 164 31-12 29 17-31-5-16 12Z" fill="#67B6FF" opacity=".42"/>
+          <path d="m402 146 34 18 39 35-42-7-28-21Z" fill="url(#bird-pink)"/>
+          <path d="m407 159 23 11 20 24-17-2-28-21Z" fill="#FC5BA9"/>
+          <path d="m434 169 41 30-25-5Z" fill="#B80967"/>
+          <g class="bird-wing-ghost" opacity="0">
+            <use href="#front-wing-art" transform="rotate(14 457 153)"/>
+          </g>
+          <g class="bird-wing-front">
+            <g id="front-wing-art">
+              <path d="m446 155 8-46 31-56 55-24-22 56-35 68-22 18Z" fill="url(#bird-wing)"/>
+              <path d="m454 109 31-56 55-24-46 49-34 82Z" fill="url(#bird-wing-light)"/>
+              <path d="m494 78 46-49-22 56-35 68Z" fill="url(#bird-wing-shade)"/>
+              <path d="m460 160 34-82-11 75-22 18Z" fill="url(#bird-fold-shade)"/>
+              <path d="m485 53 55-24-46 43-15 1Z" fill="#D3F2FF" opacity=".83"/>
+              <path d="m494 78 24 7-35 68Zm-40 31 20-17-14 68-14-5Z" fill="#4C9DFF" opacity=".26"/>
+              <path d="m450 128 6-18 38-32 44-47m-43 48-33 81" fill="none" stroke="#D3ECFF" stroke-width="1" opacity=".73"/>
+            </g>
+          </g>
+          <path d="M441 134l20-24 24-56 53-24M399 125l26-11 21 16" fill="none" stroke="#FFE2A6" stroke-width="1.15" stroke-linecap="round" opacity=".67"/>
+          <g class="bird-head">
+            <path d="m399 119 26-10 21 18-13 29-26 7-21-15Z" fill="url(#bird-body)"/>
+            <path d="m399 119 26-10 21 18-28 5-32 16Z" fill="url(#bird-wing-light)"/>
+            <path d="m386 148 32-16 15 24-26 7Z" fill="url(#bird-fold-shade)"/>
+            <path d="m393 142 8 11-85 33Z" fill="#B8E2FF"/>
+            <path d="m401 153-85 33 77-29Z" fill="#5599EE"/>
+            <path d="m386 148 13-6 8 18-13-3Z" fill="#84C8FF"/>
+            <g class="bird-gaze">
+              <g class="bird-eye">
+                <ellipse cx="408" cy="139" rx="6.9" ry="7.4" fill="url(#bird-eye-lens)" stroke="#8DC4F3" stroke-width=".85"/>
+                <circle cx="405.9" cy="136.5" r="2" fill="#F5FBFF"/>
+                <circle cx="410.5" cy="141.7" r=".95" fill="#7FBEF2"/>
+              </g>
+            </g>
+            <g class="hat-motion">
+              <g id="bird-hard-hat" transform="rotate(-12 412 112)">
+                <path d="M388 109c0-14 9-25 24-25 14 0 23 9 25 25l-3 8h-43Z" fill="url(#hat-gold)" stroke="#FFF0A9" stroke-width=".6"/>
+                <path d="M407 86c-6 3-9 11-9 22h-9c0-11 7-21 18-22Zm27 11c3 4 4 9 4 13h-17c0-12-2-21-7-26 8 1 16 6 20 13Z" fill="#AC7000" opacity=".42"/>
+                <path d="M404 87c4-2 9-4 13-2 4 5 6 12 6 21h-15c0-8 0-13-4-19Z" fill="url(#hat-brim)"/>
+                <path d="M385 108h54l8 4-8 6h-56l-7-4Z" fill="url(#hat-brim)"/>
+                <path d="M383 115h58l-3 4h-55l-7-5Z" fill="#B87D00"/>
+                <path d="M392 108h40m-41-7q5-11 14-13m-22 26h48" fill="none" stroke="#FFF1A3" stroke-linecap="round" stroke-width="1.2"/>
+              </g>
+            </g>
+          </g>
+          <path d="m410 174-8 10-7-1m23-3-7 10-6-2" fill="none" stroke="#E1B000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8"/>
+        </g>
+
+        <g id="layer-magnifying-glass" inkscape:groupmode="layer" inkscape:label="Magnifying Glass">
+          <g class="glass-tilt">
+            <g class="glass-grip" stroke-dasharray="72 100" stroke-linecap="round">
+              <path pathLength="100" d="m399 178-47 35" stroke="#0A2355" stroke-width="12" style="--grip-width:12px"/>
+              <path pathLength="100" d="m398 175-46 35" stroke="#FFD747" stroke-width="10" style="--grip-width:10px"/>
+              <path pathLength="100" d="m393 176-42 33" stroke="#FFF0A1" stroke-width="2" style="--grip-width:2px"/>
+            </g>
+            <g class="glass-optics">
+              <g id="layer-scan-beam" inkscape:groupmode="layer" inkscape:label="Scan Beam" class="scanner-cone" opacity=".83">
+                <ellipse cx="340" cy="354" rx="52" ry="23" fill="url(#scanner-footprint)"/>
+                <path d="M325 240h26l34 118q-45 17-89 0Z" fill="url(#scanner-light)"/>
+                <path d="M330 241h16l17 116q-23 9-46 0Z" fill="url(#scanner-light)" opacity=".67"/>
+                <path d="M325 241l-29 117m55-117 34 117" fill="none" stroke="url(#scanner-light)" stroke-width="1.25"/>
+                <path d="M296 358q44 17 89 0" fill="none" stroke="#9CE8FF" stroke-width="1.2" opacity=".76"/>
+                <path d="M340 255v91m-11 10h22" fill="none" stroke="#A7ECFF" stroke-width="1" stroke-dasharray="3 5" opacity=".57"/>
+              </g>
+              <circle cx="341" cy="224" r="37" fill="#091D43" opacity=".55"/>
+              <circle cx="338" cy="220" r="36" fill="url(#glass-lens)" stroke="url(#glass-rim)" stroke-width="5"/>
+              <circle cx="338" cy="220" r="31" fill="none" stroke="#A3D5FF" stroke-opacity=".54"/>
+              <path d="M315 215a24 24 0 0 1 18-18m-19 24v3m35 15a20 20 0 0 0 8-8" fill="none" stroke="#E0F3FF" stroke-linecap="round" stroke-width="2" opacity=".79"/>
+              <g clip-path="url(#lens-clip)">
+                <g class="lens-specular" opacity=".66">
+                  <path d="m302 230 47-49 12 4-51 52Z" fill="#E3F8FF" opacity=".41"/>
+                  <path d="m307 245 54-56 3 1-54 57Z" fill="#D3F5FF"/>
+                  <path d="m326 249 49-51 3 3-49 50Z" fill="#9EE5FF" opacity=".28"/>
+                </g>
+              </g>
+              <use class="lens-glint" href="#sparkle" transform="translate(316 201) scale(.62)" fill="#EDF9FF" opacity="0"/>
+              <path d="M338 213v14m-7-7h14" fill="none" stroke="#C9E7FF" stroke-linecap="round" opacity=".77"/>
+            </g>
+            <path d="m396 175 4 4" stroke="#E1B000" stroke-linecap="round" stroke-width="4"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g id="layer-particles" inkscape:groupmode="layer" inkscape:label="Particles" fill="#B4DFFF" opacity="0">
+    <g class="particle" style="--drift:7s;--phase:-1.4s"><use href="#sparkle" transform="translate(266 167) scale(.56)"/></g>
+    <g class="particle" style="--drift:8s;--phase:-5.1s"><circle cx="163" cy="186" r="2.6"/></g>
+    <g class="particle" style="--drift:9s;--phase:-4s"><use href="#sparkle" transform="translate(579 173) scale(.68)"/></g>
+    <g class="particle" style="--drift:7.5s;--phase:-3s"><circle cx="555" cy="115" r="2.1" fill="#FFD747"/></g>
+    <g class="particle" style="--drift:8.4s;--phase:-4.3s"><use href="#sparkle" transform="translate(223 404) scale(.48)" fill="#FFD747"/></g>
+    <g class="particle" style="--drift:6.8s;--phase:-2.7s"><circle cx="290" cy="210" r="1.9"/></g>
+    <g class="particle" style="--drift:8.2s;--phase:-5.6s"><circle cx="468" cy="257" r="2.5"/></g>
+    <g class="particle" style="--drift:9.5s;--phase:-4.2s"><use href="#sparkle" transform="translate(601 383) scale(.42)"/></g>
+    <g class="particle" style="--drift:7.4s;--phase:-3.3s"><circle cx="89" cy="362" r="1.8"/></g>
+    <g class="particle" style="--drift:10s;--phase:-5.5s"><use href="#sparkle" transform="translate(204 135) scale(.39)" fill="#FFD747"/></g>
+  </g>
+</svg>
